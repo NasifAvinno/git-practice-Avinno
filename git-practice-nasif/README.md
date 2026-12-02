@@ -34,9 +34,9 @@ git-practice-Avinno/
     `-- utils.py
 ```
 
-## Run the Program
+## How to Run
 
-Install Python 3, open a terminal at the repository root, and run:
+Install Python 3, open a terminal in the project root directory, and run:
 
 ```powershell
 python src/main.py
