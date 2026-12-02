@@ -1,15 +1,46 @@
+# Python Calculator - Git and GitHub Practice
 
-# Git and GitHub Practical Assignment
+**Student:** Nasif Erfan
 
-Name : Nasif Erfan
+## Project Description
 
-# About This Project
+A small Python command-line calculator created to practice Python, Git, and
+GitHub. The program displays the student's name and the current date, then
+prints sample results for basic arithmetic operations.
 
-This project demonstrates basic Git and GitHub operations.
+## Features
 
-It includes a simple Python calculator that can perform arithmetic operations such as addition, subtraction, multiplication, and division.
+- Adds, subtracts, multiplies, and divides numbers.
+- Displays the current date.
+- Handles division by zero by returning an error message.
 
-# Technologies Used
-- Python
+## Technologies Used
+
+- Python 3 (standard library; no third-party packages required)
 - Git
 - GitHub
+
+## Project Folder Structure
+
+```text
+git-practice-Avinno/
+|-- docs/
+|   `-- project-description.md
+|-- git-practice-nasif/
+|   |-- .gitignore
+|   `-- README.md
+`-- src/
+    |-- main.py
+    `-- utils.py
+```
+
+## Run the Program
+
+Install Python 3, open a terminal at the repository root, and run:
+
+```powershell
+python src/main.py
+```
+
+The program prints sample results using `10` and `5`, including a division by
+zero example.
